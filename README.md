@@ -5,6 +5,7 @@
 
 *Operating at the intersection of Human Psychology, Healthcare-AI, Generative Cinema, and Digital Business.*
 
+[![Website](https://img.shields.io/badge/Website-Mind%20Protocol-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=black)](https://fatehkhanmagsi78600-bit.github.io/)
 [![YouTube](https://img.shields.io/badge/YouTube-Mind%20Protocol-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MindProtocolOfficial)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fateh%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fateh-khan-a1a599448/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-fatehkhan78600-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/fatehkhan78600)
@@ -33,6 +34,7 @@
 ---
 
 ### Connect Across All Platforms
+- **Official Website:** [fatehkhanmagsi78600-bit.github.io](https://fatehkhanmagsi78600-bit.github.io/)
 - **YouTube:** [youtube.com/@MindProtocolOfficial](https://www.youtube.com/@MindProtocolOfficial)
 - **TikTok:** [tiktok.com/@mindprotocolofficial](https://www.tiktok.com/@mindprotocolofficial)
 - **LinkedIn:** [linkedin.com/in/fateh-khan-a1a599448](https://www.linkedin.com/in/fateh-khan-a1a599448/)
